@@ -33,3 +33,5 @@ Gestionarul poate solicita afișarea produselor în funcție de categorie. Siste
 Pentru adăugarea unui produs nou, gestionarul introduce informațiile necesare, iar sistemul le transmite către baza de date pentru salvare. După confirmare, produsul este afișat ca fiind adăugat.
 
 De asemenea, la recepția mărfii, gestionarul înregistrează produsele primite. Sistemul transmite solicitarea de actualizare a stocului către baza de date, iar după modificarea cantităților, noul stoc este afișat în aplicație.
+Registrul riscurilor
+<img width="1142" height="566" alt="image" src="https://github.com/user-attachments/assets/0e66237e-b82a-43f1-97b5-ae38e938ae29" />
